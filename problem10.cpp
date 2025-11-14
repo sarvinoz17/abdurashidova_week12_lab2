@@ -1,0 +1,22 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int singleNum(vector<int>& vec) {
+    int result = 0;
+    for (int i = 0; i < vec.size(); i++) {
+        result ^= vec[i];
+    }
+    return result;
+}
+
+int main() {
+    vector<int> v;
+    int t;
+    while (cin >> t) {
+        v.push_back(t);
+        if (cin.peek() == '\n') break; }
+    cout << singleNum(v) << endl;
+
+    return 0;
+}
